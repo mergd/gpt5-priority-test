@@ -1,0 +1,23 @@
+{
+  "name": "gpt-5-bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-shot benchmark comparing gpt-5 vs gpt-5-fast across prompt/tool/web/multimodal tasks using OpenAI Responses API.",
+  "type": "module",
+  "scripts": {
+    "bench": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "bin": {
+    "gpt5-bench": "src/cli.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  }
+}
